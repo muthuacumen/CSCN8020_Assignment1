@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Student** | Muthuraj Jayakumar |
-| **Student ID** | 9091405 |
+| **Student ID** | 9084570 |
 | **Course** | CSCN8020 — Reinforcement Learning Programming |
 | **Repository** | https://github.com/muthuacumen/CSCN8020_Assignment1.git |
 
