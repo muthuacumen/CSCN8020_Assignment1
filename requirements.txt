@@ -1,0 +1,11 @@
+# CSCN8020 Assignment 1 — tested with Python 3.14 (any Python >= 3.10 should work)
+# Pinned versions so the evaluator's environment matches the development one.
+gymnasium==1.3.0
+numpy==2.4.1
+pandas==3.0.0
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# To open and run the notebook
+jupyterlab==4.5.3
+ipykernel==7.1.0
